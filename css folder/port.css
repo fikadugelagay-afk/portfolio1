@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-color:#0F172A;
+}
+
+header {
+    background-color: #12345a;
+    color: white;
+    padding: 5px;
+    align-items: center;
+}
+header h2 {
+    text-align: center;
+}
+header nav{
+    width: 450px;
+    margin: 0 auto;
+}
+ #front {
+    color: #39FF14;
+ }
+ #website {
+    color: white;
+ }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+a:hover{
+    background-color:#38BDF8;
+    text-decoration: underline;
+    padding: 15px 15px;
+}
+.project img {
+    width: 150px;
+}
+#name-image {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+} 
+
+.my-assign h1 {
+    color: #1769e0;
+    font-size: 20px;
+} 
+.my-assign p {
+    color: #1769e0;
+    font-size: 10px;
+}
+
+.my-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 10px;
+}
+#color{
+    color: white;
+}
+#colors{
+    color: white;
+}
+input{
+    margin-bottom: 7px;
+}
+#about-me {
+    background-color: #eaf2ff;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+}
+.container {
+   border: 2px solid saddlebrown;
+   border-radius: 7px;
+    background: purple;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+button{
+border-radius: 5px;
+width:90px ;
+height: 30px;
+font-size:medium ;
+}
+button:hover{
+    background: #0056c7;
+}
+input,textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#skills {
+     width: 300px;
+     margin: 0 auto;
+    padding: 10px;
+
+}
+#color{
+     text-align: center;
+}
+.skill-list {
+    max-width: 300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.skill-list p {
+    width: 80px;
+    font-size: 10px;
+    text-align: center;
+    background-color: gray;
+    padding: 15px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+#pro{
+    width: 300px;
+    margin: 0 auto;
+}
+
+#error,#error-1, #error-2{
+    color:red;
+}
+#projects {
+    border: 2px solid yellow;
+    border-radius: 2px;
+    box-shadow: 5px 20px 15px red;
+    color: white;
+    padding: 30px;
+    text-align: center;
+     font-size: 20px;
+}
+
+.project {  
+    padding: 5px;
+    margin: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+#move-down{
+    margin-top: 50px;
+}
+#contact {
+    background-color: #dceaff;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media (min-width: 600px) {
+
+    header {
+        display: flex;
+      justify-content: space-between;
+     
+    }
+    header nav {
+        margin-right: 0px;
+    }
+
+   .my-assign{
+   max-width: 50% ;
+   }
+   .my-assign h1  {
+    font-size: 40px;
+}
+.my-assign h2{
+    font-size: 32px;
+}
+ .my-assign #projects{
+     font-size: 30px;
+ }
+ .my-assign p{
+  font-size: 25px;
+ }
+#about-me{
+     display: flex;
+      justify-content: space-between;
+}
+.skill-list p{
+width: 120px;
+font-size: medium;
+}
+#skill{
+    size: 700px;
+}
+  .skill-list {
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+       
+    }
+#pro{
+ width: 600px;
+margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+#contact{
+    width: 600px;
+margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+}
