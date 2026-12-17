@@ -14,7 +14,7 @@ form.addEventListener("submit", function(event) {
         document.getElementById("error").innerHTML = "Name is required";
         valid = false;
     } else {
-        document.getElementById("error-1").innerHTML = "";
+        document.getElementById("error").innerHTML = "";
     }
 
     if (email === "") {

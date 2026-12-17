@@ -26,7 +26,12 @@ body {
     color: white;
     text-decoration: none;
 }
-
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
 
 .banner {
     background: purple;
