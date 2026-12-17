@@ -32,7 +32,7 @@ nav a {
 a:hover{
     background-color:#38BDF8;
     text-decoration: underline;
-    padding: 15px 15px;
+    padding: 3px 3px;
 }
 .project img {
     width: 150px;
